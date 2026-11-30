@@ -1,0 +1,14 @@
+# Local configuration and sensitive material
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*.log
+*.sqlite
+*.sqlite3
+.DS_Store
+Thumbs.db
+node_modules/
