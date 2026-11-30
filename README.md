@@ -6,7 +6,7 @@ Haystack is a public Discord paper trading app for learning, competition, and co
 
 Discord Discovery: https://discord.com/discovery/applications/1511935445385220167
 
-Landing Page: https://tm44.link/haystack
+[Haystack user guide](https://tilhr.github.io/haystack/) · [Self-hosted landing page](https://tm44.link/haystack)
 
 Haystack lets users check market quotes, build simulated portfolios, make paper trades, view trade history, and compete on server leaderboards — all with no real money, no broker connection, and no financial advice.
 
