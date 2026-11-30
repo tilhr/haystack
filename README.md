@@ -1,5 +1,7 @@
 # Haystack
 
+> **Repository scope:** public product documentation and legal pages. The Discord application implementation is not included in this repository.
+
 Haystack is a public Discord paper trading app for learning, competition, and community fun.
 
 Discord Discovery: https://discord.com/discovery/applications/1511935445385220167
@@ -66,3 +68,8 @@ Haystack is currently in public beta.
 
 Powered by Barndoor.
 Created by @tilhr.
+## Engineering and support
+
+This repository publishes the user-facing documentation for Haystack. It does not contain the application backend, operational configuration, or user data. Feature descriptions document intended product behavior rather than independently reproducible implementation guarantees.
+
+For security concerns, see [SECURITY.md](SECURITY.md). For an overview of the public documentation boundary, see [docs/architecture.md](docs/architecture.md).
