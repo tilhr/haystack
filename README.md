@@ -23,7 +23,6 @@ Haystack lets users check market quotes, build simulated portfolios, make paper 
 * User data deletion command
 
 ## Commands
-
 ### Getting Started
 
 * `/about` — What Haystack is
@@ -62,7 +61,7 @@ Market data may be delayed, inaccurate, unavailable, or incomplete.
 
 ## Status
 
-Haystack is currently in public beta.
+Haystack is documented as a public beta. This repository does not establish live application availability; see the [service notice](https://tm44.link/haystack).
 
 ---
 
