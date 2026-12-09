@@ -17,6 +17,18 @@
       color: #f5f7fa;
     }
     a { color: #4ade80; }
+    .guide-link {
+      display: inline-block;
+      padding: 6px 12px;
+      border-radius: 6px;
+      background: #4ade80;
+      color: #0b1220;
+      font-weight: 700;
+    }
+    a:focus-visible {
+      outline: 2px solid #f5f7fa;
+      outline-offset: 3px;
+    }
     .card {
       background: #111827;
       padding: 24px;
@@ -28,21 +40,23 @@
 <body>
   <div class="card">
     <h1>Haystack Discord paper trading guide</h1>
+    <p>This guide documents the public beta and does not confirm that the app is currently available.</p>
+    <p><a class="guide-link" href="#guide">Read the guide</a></p>
+    <p><a href="https://discord.com/discovery/applications/1511935445385220167">Find Haystack in the Discord App Directory</a></p>
     <p>Haystack is a Discord app for practicing stock trades with simulated cash.
       I’m <a href="https://github.com/tilhr">Tyler Rodgers (tilhr)</a>, the app’s developer.
       Each Discord server has its own portfolios and leaderboard.</p>
-    <h2>How to try a paper trade</h2>
+    <h2 id="guide">How to try a paper trade</h2>
     <p>Use <code>/balance</code> to see your simulated cash and <code>/quote</code> to look up a ticker.
       Use <code>/paperbuy</code> to try a purchase, then <code>/portfolio</code> to see the position.
       Trades are simulated and use no real money.</p>
-    <p>This guide documents the public beta and does not confirm that the app is currently available. See the <a href="https://tm44.link/haystack">website maintenance notice</a>.</p>
-    <p><a href="https://discord.com/discovery/applications/1511935445385220167">Find Haystack in the Discord App Directory</a>
-      or <a href="https://github.com/tilhr/haystack#commands">browse all Haystack commands</a>.</p>
+    <p><a href="https://github.com/tilhr/haystack#commands">Browse all Haystack commands</a>.</p>
     <h2>App policies</h2>
     <ul>
       <li><a href="terms.html">Terms of Service</a></li>
       <li><a href="privacy.html">Privacy Policy</a></li>
     </ul>
+    <p><a href="https://tm44.link/haystack">Website maintenance notice</a> (not a Haystack status page).</p>
   </div>
 </body>
 </html>
