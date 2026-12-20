@@ -65,7 +65,6 @@ Haystack is documented as a public beta. This repository does not establish live
 
 ---
 
-Powered by Barndoor.
 Created by @tilhr.
 ## Engineering and support
 
